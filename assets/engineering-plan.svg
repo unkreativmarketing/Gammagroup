@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="460" viewBox="0 0 760 460">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#d7d4cb" stroke-width=".65"/></pattern>
+    <pattern id="rollers" width="9" height="48" patternUnits="userSpaceOnUse"><rect width="9" height="48" fill="#dadad3"/><path d="M2 0v48m3-48v48" stroke="#777b76"/><path d="M3 0v48" stroke="#fff"/></pattern>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-1 1l2-2m-1 8l7-7m-1 8l2-2" stroke="#b8b8ae" fill="none"/></pattern>
+    <g id="pallet" stroke="#616560" fill="#eeede6"><rect width="52" height="43"/><path d="M3 3h46v37H3zM6 4l40 35m0-35L6 39" fill="none"/><path d="M15 1v41m22-41v41" stroke-width="3"/></g>
+    <g id="socket" fill="#f7f6f0" stroke="#383c39"><circle cx="0" cy="-22" r="6"/><circle cx="0" cy="-22" r="2"/></g>
+    <g id="post" fill="#313532"><rect x="-5" y="-5" width="10" height="10"/><path d="M-2 0h4m-2-2v4" stroke="#f9f8f2" stroke-width=".7"/></g>
+    <g id="tick" stroke="#797d77"><path d="M-4 4l8-8"/></g>
+    <style>@media (prefers-reduced-motion:no-preference){#rotor{transform-origin:382px 212px;animation:index 1.6s ease-in-out 1}}@keyframes index{from{transform:rotate(-60deg)}to{transform:rotate(0deg)}}</style>
+  </defs>
+  <rect width="760" height="460" fill="#f6f5ef"/><rect width="760" height="460" fill="url(#grid)"/>
+  <!-- Survey frame, witness lines and column centres -->
+  <g fill="none" stroke="#93968e" stroke-width=".8">
+    <path d="M16 33V17h16m696 0h16v16m0 394v16h-16m-696 0H16v-16M55 46h650M55 37v38m192-38v38m258-38v38m200-38v38M724 82v274m-14-274h22m-22 274h22"/>
+    <use xlink:href="#tick" x="55" y="46"/><use xlink:href="#tick" x="247" y="46"/><use xlink:href="#tick" x="505" y="46"/><use xlink:href="#tick" x="705" y="46"/><use xlink:href="#tick" x="724" y="82"/><use xlink:href="#tick" x="724" y="356"/>
+  </g>
+  <!-- Wall openings on the transfer axis and the south service aisle -->
+  <path d="M55 188V82h650v106m0 48v120H333m-38 0H55V236" fill="none" stroke="#353936" stroke-width="6"/>
+  <g fill="none" stroke="#5d625c" stroke-width="3"><path d="M247 82v94m0 72v35m258-201v94m0 72v35M55 292h102m35 0h203m36 0h202m34 0h38"/></g>
+  <g fill="none" stroke="#8a8e86"><path d="M157 292v-35a35 35 0 0 1 35 35m203 0v-36a36 36 0 0 1 36 36m202 0v-34a34 34 0 0 1 34 34M295 356v-38a38 38 0 0 1 38 38"/><path d="M72 310h206m63 0h346M72 339h206m63 0h346" stroke-dasharray="7 5"/></g>
+  <g><use xlink:href="#post" x="55" y="82"/><use xlink:href="#post" x="247" y="82"/><use xlink:href="#post" x="505" y="82"/><use xlink:href="#post" x="705" y="82"/><use xlink:href="#post" x="55" y="356"/><use xlink:href="#post" x="247" y="356"/><use xlink:href="#post" x="505" y="356"/><use xlink:href="#post" x="705" y="356"/></g>
+  <!-- Staging rack, roller track, guarded indexing table and gauging station -->
+  <g stroke="#464b46" fill="#eeede7"><rect x="77" y="103" width="137" height="60"/><use xlink:href="#pallet" x="86" y="112"/><use xlink:href="#pallet" x="153" y="112"/><path d="M78 107h135m-135 52h135"/>
+    <rect x="59" y="191" width="641" height="42" fill="url(#rollers)"/><path d="M59 195h641M59 229h641"/>
+    <rect x="316" y="148" width="132" height="128" fill="url(#hatch)" stroke-dasharray="5 3"/><rect x="325" y="157" width="114" height="110" fill="#eeede7"/><path d="M331 164h102v96H331z" fill="none"/><circle cx="382" cy="212" r="43" fill="#c1c3ba"/><circle cx="382" cy="212" r="35" fill="#e6e6de"/>
+    <g id="rotor"><use xlink:href="#socket" x="382" y="212"/><use xlink:href="#socket" transform="rotate(60 382 212) translate(382 212)"/><use xlink:href="#socket" transform="rotate(120 382 212) translate(382 212)"/><use xlink:href="#socket" transform="rotate(180 382 212) translate(382 212)"/><use xlink:href="#socket" transform="rotate(240 382 212) translate(382 212)"/><use xlink:href="#socket" transform="rotate(300 382 212) translate(382 212)"/></g>
+    <path d="M270 100h111v22H270zM299 100v22m29-22v22m26-22v22M373 122v25m5-25v25"/>
+    <rect x="543" y="105" width="124" height="40"/><path d="M549 111h46v28h-46zM605 111h18v28h-18z"/><circle cx="645" cy="125" r="10"/><circle cx="645" cy="125" r="5"/>
+    <rect x="559" y="184" width="29" height="56"/><path d="M564 188h19v48h-19z" fill="#c0c3ba"/><path d="M570 191v42m7-42v42"/><rect x="645" y="188" width="43" height="48"/><path d="M649 192h35v40h-35zM654 197l25 30m0-30l-25 30"/>
+  </g>
+  <path d="M29 212h702" stroke="#fff" stroke-width="5"/><g fill="#d71c25"><path d="M29 212h699" stroke="#d71c25" stroke-width="2.3"/><path d="m226 206 11 6-11 6zm266 0 11 6-11 6zm230 0 11 6-11 6z"/></g>
+  <g fill="none" stroke="#767b74"><path d="M128 238v31l-21 21v100h-9m273-120v120h-9m237-153v153h-9"/></g>
+  <g fill="#292d2a"><path d="M60 377h38v27H60zm264 0h38v27h-38zm228 0h38v27h-38z"/></g>
+  <g fill="white" font-family="Arial, sans-serif" font-weight="700" font-size="17" text-anchor="middle"><text x="79" y="397">01</text><text x="343" y="397">02</text><text x="571" y="397">03</text></g>
+</svg>
