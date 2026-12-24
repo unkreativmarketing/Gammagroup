@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 520" width="760" height="520" fill="none">
+  <defs>
+    <radialGradient id="night"><stop stop-color="#102c48"/><stop offset=".74" stop-color="#071827"/><stop offset="1" stop-color="#061323" stop-opacity="0"/></radialGradient>
+    <radialGradient id="shadow"><stop stop-color="#010811"/><stop offset="1" stop-color="#010811" stop-opacity="0"/></radialGradient>
+    <linearGradient id="steel"><stop stop-color="#192d3e"/><stop offset=".08" stop-color="#69869a"/><stop offset=".19" stop-color="#d4e4e9"/><stop offset=".28" stop-color="#899da9"/><stop offset=".43" stop-color="#455c6b"/><stop offset=".57" stop-color="#9fb3be"/><stop offset=".69" stop-color="#506879"/><stop offset=".84" stop-color="#233747"/><stop offset=".95" stop-color="#42657d"/><stop offset="1" stop-color="#182b3b"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2=".84" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#526979"/><stop offset=".24" stop-color="#b9ccd5"/><stop offset=".43" stop-color="#708a9b"/><stop offset=".66" stop-color="#445d70"/><stop offset="1" stop-color="#8daab9"/></linearGradient>
+    <linearGradient id="blue"><stop stop-color="#092a57"/><stop offset=".23" stop-color="#318cdb"/><stop offset=".35" stop-color="#8adfff"/><stop offset=".53" stop-color="#1465bb"/><stop offset="1" stop-color="#072347"/></linearGradient>
+    <linearGradient id="glass"><stop stop-color="#285666" stop-opacity=".86"/><stop offset=".18" stop-color="#b7ebed" stop-opacity=".93"/><stop offset=".31" stop-color="#63969f" stop-opacity=".55"/><stop offset=".73" stop-color="#123840" stop-opacity=".82"/><stop offset="1" stop-color="#9dd4da" stop-opacity=".84"/></linearGradient>
+    <g id="disc"><path d="M-200 0a200 54 0 0 1 400 0v12a200 54 0 0 1-400 0Z" fill="url(#steel)" stroke="#182e40"/><ellipse rx="200" ry="54" fill="url(#face)" stroke="#bbd0dc"/><path d="M-199 7a199 53 0 0 0 398 0" stroke="#d5e7ee" opacity=".61"/></g>
+    <g id="bolt"><ellipse rx="4.3" ry="2.2" fill="#263a48"/><path d="m-3-1 1-1.6 3.5-.2L3-.8 1.7.7h-3.5Z" fill="#b9c9d0"/></g>
+    <g id="bottle"><path d="M-4 0h8v8c0 3 6 6 6 12v28q0 4-10 4t-10-4V20c0-6 6-9 6-12Z" fill="url(#glass)" stroke="#a1cbd2" stroke-width=".9"/><path d="M-8 26q8 2 16 0v21q-8 4-16 0Z" fill="#42b6cb" opacity=".29"/><path d="M-6 19v24M-4 3h8m-8 3h8" stroke="#deffff" stroke-linecap="round" opacity=".72"/><ellipse rx="4.6" ry="1.5" fill="#294750" stroke="#bad9de"/></g>
+    <g id="head"><path d="M-7 12c-16 1-16 20-7 20h8" stroke="#142b3c" stroke-width="5"/><path d="M-7 12c-16 1-16 20-7 20h8" stroke="#5d9bb8" stroke-width="1.4"/><path d="M-5-3h10v13H-5z" fill="url(#steel)"/><path d="m-9 5 4-3h10l4 3v6l-4 3H-5l-4-3Z" fill="url(#steel)" stroke="#374c5b"/><rect x="-7" y="13" width="14" height="17" rx="3" fill="url(#blue)"/><path d="M-7 17h14m-14 3h14m-14 4h14" stroke="#102e51"/><path d="m-9 30 4-2H5l4 2v6l-4 3H-5l-4-3Z" fill="url(#steel)"/><path d="M-5 38H5v7l-3 5v9h-4v-9l-3-5Z" fill="url(#steel)"/><path d="M-6 40H6" stroke="#b6cdd6" stroke-width="2"/></g>
+    <g id="station"><use xlink:href="#bottle" y="61"/><use xlink:href="#head"/></g>
+    <g id="pipe"><path d="M0 0v-12q0-9 9-9l35-10q10-2 10-10v-6" stroke="#1c3344" stroke-width="10"/><path d="M-1 0v-12q0-10 10-11l35-10q9-2 9-9v-5" stroke="#93adbb" stroke-width="6"/><path d="M-2-2v-11q0-9 10-11l35-10" stroke="#e1eef1" stroke-width="1.6"/><path d="M-5-6H4" stroke="#22394c" stroke-width="4"/></g>
+    <pattern id="belt" width="12" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)"><rect width="12" height="18" fill="#344c5b"/><path d="m1 0 6 18" stroke="#182d3b" stroke-width="2"/><path d="m3 0 6 18" stroke="#657d8a"/></pattern>
+  </defs>
+  <ellipse cx="380" cy="260" rx="380" ry="258" fill="url(#night)"/>
+  <ellipse cx="366" cy="442" rx="286" ry="46" fill="url(#shadow)"/>
+  <!-- Sealed drive pedestal and lower indexing platter. -->
+  <g transform="translate(370 0)">
+    <use xlink:href="#disc" transform="translate(0 408) scale(.67 .73)"/>
+    <path d="M-118 321h236v79a118 34 0 0 1-236 0Z" fill="url(#steel)" stroke="#294150"/>
+    <path d="M-110 374a110 31 0 0 0 220 0v10a110 31 0 0 1-220 0Z" fill="#1f384b"/>
+    <use xlink:href="#disc" transform="translate(0 317) scale(.91 .86)"/>
+    <use xlink:href="#disc" transform="translate(0 301) scale(1.02 1)"/>
+    <path d="M-196 292a196 53 0 0 0 392 0v10a196 53 0 0 1-392 0Z" fill="url(#blue)"/>
+    <use xlink:href="#disc" transform="translate(0 284)"/>
+    <ellipse cy="284" rx="177" ry="46" stroke="#304d60" stroke-width="2"/>
+    <g opacity=".75"><use xlink:href="#station" x="-153" y="139"/><use xlink:href="#station" x="-96" y="126"/><use xlink:href="#station" x="100" y="126"/><use xlink:href="#station" x="154" y="140"/></g>
+    <use xlink:href="#disc" transform="translate(0 271) scale(.49 .5)"/>
+    <path d="M-71 163H71v103a71 22 0 0 1-142 0Z" fill="url(#steel)"/>
+    <path d="M-71 223a71 22 0 0 0 142 0v10a71 22 0 0 1-142 0Z" fill="#284355"/>
+    <use xlink:href="#station" x="-191" y="173"/><use xlink:href="#station" x="191" y="173"/>
+    <use xlink:href="#station" x="-166" y="194"/><use xlink:href="#station" x="166" y="194"/>
+    <use xlink:href="#station" x="-122" y="210"/><use xlink:href="#station" x="122" y="210"/>
+    <use xlink:href="#station" x="-65" y="219"/><use xlink:href="#station" x="65" y="219"/><use xlink:href="#station" y="222"/>
+    <!-- Annular product tank with a recessed blue gasket and spun lid. -->
+    <use xlink:href="#disc" transform="translate(0 158)"/>
+    <path d="M-194 128h388v28a194 53 0 0 1-388 0Z" fill="url(#steel)"/>
+    <path d="M-194 147a194 53 0 0 0 388 0v5a194 53 0 0 1-388 0Z" fill="url(#blue)"/>
+    <use xlink:href="#disc" transform="translate(0 124)"/>
+    <ellipse cy="124" rx="186" ry="48" stroke="#384e5f"/><ellipse cy="123" rx="181" ry="46" stroke="#c5d6de"/>
+    <ellipse cy="123" rx="145" ry="36" stroke="#4c6475"/><ellipse cy="123" rx="141" ry="35" stroke="#b8cbd3"/>
+    <use xlink:href="#bolt" x="-191" y="124"/><use xlink:href="#bolt" x="191" y="124"/><use xlink:href="#bolt" x="-144" y="156"/><use xlink:href="#bolt" x="144" y="156"/><use xlink:href="#bolt" y="174"/><use xlink:href="#bolt" x="-138" y="89"/><use xlink:href="#bolt" x="138" y="89"/>
+    <use xlink:href="#disc" transform="translate(0 111) scale(.46 .53)"/>
+    <path d="M-55 71H55v39a55 15 0 0 1-110 0Z" fill="url(#steel)"/>
+    <use xlink:href="#disc" transform="translate(0 70) scale(.3 .33)"/>
+    <path d="M-27 56h54v11a27 8 0 0 1-54 0Z" fill="url(#blue)"/><ellipse cy="56" rx="27" ry="8" fill="url(#face)" stroke="#c2d5dd"/>
+    <use xlink:href="#pipe" transform="translate(-119 128) scale(1.25 .88)"/><use xlink:href="#pipe" transform="translate(-71 149) scale(.83 1.15)"/>
+    <use xlink:href="#pipe" transform="translate(119 128) scale(-1.25 .88)"/><use xlink:href="#pipe" transform="translate(71 149) scale(-.83 1.15)"/>
+  </g>
+  <!-- Tangential discharge conveyor, with return housing and twin guide rails. -->
+  <g transform="translate(62 413) skewY(-10)">
+    <g fill="url(#steel)" stroke="#203747"><path d="M43 7h15v60H43zM535 7h14v60h-14z"/><path d="m35 65 22-2 9 5-23 3Zm492 0 22-2 9 5-23 3Z"/></g>
+    <path d="m0 0 26-11h613L615 0Z" fill="url(#belt)" stroke="#9ab4c3"/><path d="M0 0h615v17H0Z" fill="url(#face)" stroke="#304859"/><path d="m615 0 24-11V5l-24 12Z" fill="#283f51"/><path d="M1 12h613" stroke="#244a68" stroke-width="3"/>
+    <g fill="#233b4c"><circle cx="13" cy="6" r="2"/><circle cx="118" cy="6" r="2"/><circle cx="238" cy="6" r="2"/><circle cx="358" cy="6" r="2"/><circle cx="478" cy="6" r="2"/><circle cx="602" cy="6" r="2"/></g>
+  </g>
+  <g><use xlink:href="#bottle" x="105" y="348"/><use xlink:href="#bottle" x="143" y="341"/><use xlink:href="#bottle" x="182" y="334"/><use xlink:href="#bottle" x="528" y="273"/><use xlink:href="#bottle" x="566" y="266"/><use xlink:href="#bottle" x="604" y="260"/><use xlink:href="#bottle" x="642" y="253"/></g>
+  <g transform="translate(62 413) skewY(-10)"><path d="M14 4v-28m135 28v-28M316 4v-28M478 4v-28M603 4v-28" stroke="#435f71" stroke-width="5"/><path d="M5-21h605M5-12h605" stroke="#243b4c" stroke-width="4"/><path d="M5-22h605M5-13h605" stroke="#b1c9d5" stroke-width="1.6"/></g>
+</svg>
