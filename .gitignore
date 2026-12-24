@@ -1,0 +1,3 @@
+# Customer source documents are not website assets.
+*.[pP][dD][fF]
+.DS_Store

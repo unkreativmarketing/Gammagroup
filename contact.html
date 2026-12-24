@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Gammagroup Industries</title><meta name="description" content="Use this worksheet to describe the product, capacity and constraints before a technical discussion. It stays in your browser: downloading a copy does not send an enquiry.">
+<link rel="canonical" href="contact.html">
+<link rel="alternate" hreflang="en" href="contact.html">
+<link rel="alternate" hreflang="de" href="kontakt.html">
+<link rel="alternate" hreflang="x-default" href="contact.html">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><img src="logo-white.png" alt=""><span>Gammagroup<small>Industries</small></span></a>
+<button hidden type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="true">Menu</button>
+<nav id="main-nav" class="site-nav" aria-label="Main navigation"><a class="" href="water.html">Water bottling</a> <a class="" href="lpg-cylinders.html">LPG cylinders</a> <a class="" href="engineering.html">Engineering</a> <a class="" href="contact.html" aria-current="page">Contact</a></nav>
+<nav class="lang-switch" aria-label="Page language"><a lang="en" hreflang="en" href="contact.html" aria-current="page">English</a> <a lang="de" hreflang="de" href="kontakt.html">Deutsch</a></nav></div></header>
+<main id="main" tabindex="-1"><section class="wrap hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">Contact</p>
+<h1 id="page-title">Prepare a <em>project brief.</em></h1><p class="lead">Use this worksheet to describe the product, capacity and constraints before a technical discussion. It stays in your browser: downloading a copy does not send an enquiry.</p><a class="btn" href="#briefing">Your planning notes</a> <a class="link" href="engineering.html">Engineering</a></div>
+<figure class="hero-media"><img src="assets/layout.jpg" alt="Illustrative equipment layout"></figure></section>
+<section class="wrap section" id="overview"><div class="section-heading"><h2>Your planning notes</h2></div>
+<form id="briefing" method="dialog"><p><label for="field-0">Project area</label><select id="field-0" name="Project area"><option>Water bottling</option><option>LPG cylinders</option><option>Engineering</option></select></p>
+<p><label for="field-1">Product and format</label><input id="field-1" name="Product and format"></p>
+<p><label for="field-2">Target capacity and units</label><input id="field-2" name="Target capacity and units"></p>
+<p><label for="field-3">Layout constraints and open questions</label><textarea id="field-3" name="Layout constraints and open questions" rows="5"></textarea></p>
+<button hidden type="submit" class="btn">Download brief (.txt)</button>
+<noscript><p>To keep your notes without JavaScript, print this page or copy the completed fields into a local document.</p></noscript></form></section>
+<aside class="band"><div class="wrap"><h2>Send us your project brief</h2><a class="btn" href="mailto:info@gammagroup.info">info@gammagroup.info</a></div></aside></main>
+<footer class="site-footer"><div class="wrap"><p>Gammagroup Industries</p><nav aria-label="All pages"><a class="" href="index.html">Home</a> <a class="" href="water.html">Water bottling</a> <a class="" href="lpg-cylinders.html">LPG cylinders</a> <a class="" href="lpg-production.html">LPG production</a> <a class="" href="lpg-projects.html">LPG projects</a> <a class="" href="engineering.html">Engineering</a> <a class="" href="company.html">Company</a> <a class="" href="contact.html" aria-current="page">Contact</a></nav></div></footer>
+<script>
+const toggle = document.querySelector('.menu-toggle'), nav = document.querySelector('#main-nav');
+const mobile = matchMedia('(max-width: 60rem)');
+function showMenu(open) {
+  nav.hidden = !open;
+  nav.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+}
+function syncMenu() { toggle.hidden = !mobile.matches; showMenu(!mobile.matches); }
+toggle.addEventListener('click', () => showMenu(nav.hidden));
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && mobile.matches && !nav.hidden) { showMenu(false); toggle.focus(); } });
+mobile.addEventListener('change', syncMenu); syncMenu(); document.documentElement.classList.add('js');
+
+const form = document.querySelector('#briefing');
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const german = document.documentElement.lang === 'de';
+  const lines = [...new FormData(form)].map(([key, value]) => key + ': ' + value.trim());
+  const file = new Blob([document.title + '\n\n' + lines.join('\n\n')], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(file);
+  a.download = german ? 'Projektbriefing.txt' : 'Project-brief.txt'; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+});
+form.querySelector('button').hidden = false;
+</script></body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPG cylinders | Gammagroup Industries</title><meta name="description" content="The product is a vessel for liquefied petroleum gas (LPG). Manufacturing the vessel and filling it with gas are different activities; this scope covers manufacturing only.">
+<link rel="canonical" href="lpg-cylinders.html">
+<link rel="alternate" hreflang="en" href="lpg-cylinders.html">
+<link rel="alternate" hreflang="de" href="lpg-zylinder.html">
+<link rel="alternate" hreflang="x-default" href="lpg-cylinders.html">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><img src="logo-white.png" alt=""><span>Gammagroup<small>Industries</small></span></a>
+<button hidden type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="true">Menu</button>
+<nav id="main-nav" class="site-nav" aria-label="Main navigation"><a class="" href="water.html">Water bottling</a> <a class="" href="lpg-cylinders.html" aria-current="page">LPG cylinders</a> <a class="" href="engineering.html">Engineering</a> <a class="" href="contact.html">Contact</a></nav>
+<nav class="lang-switch" aria-label="Page language"><a lang="en" hreflang="en" href="lpg-cylinders.html" aria-current="page">English</a> <a lang="de" hreflang="de" href="lpg-zylinder.html">Deutsch</a></nav></div></header>
+<main id="main" tabindex="-1"><section class="wrap hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">LPG cylinders</p>
+<h1 id="page-title">Inside a <em>composite LPG cylinder.</em></h1><p class="lead">The product is a vessel for liquefied petroleum gas (LPG). Manufacturing the vessel and filling it with gas are different activities; this scope covers manufacturing only.</p><a class="btn" href="#overview">Three parts, distinct functions</a> <a class="link" href="lpg-production.html">LPG production</a></div>
+<figure class="hero-media"><img src="assets/lpg.jpg" alt="Illustration of composite cylinder manufacturing"></figure></section>
+<section class="wrap section" id="overview"><div class="section-heading"><h2>Three parts, distinct functions</h2></div>
+<div class="process"><details><summary>HDPE liner</summary><p>The inner liner defines the vessel shape and provides the gas barrier. Its interface with the valve connection belongs in the product specification.</p></details>
+<details><summary>Glass fibre and epoxy</summary><p>Glass fibre bonded in an epoxy matrix forms the structural reinforcement around the liner.</p></details>
+<details><summary>Outer casing</summary><p>The casing protects the composite body during handling. It does not replace the structural reinforcement or final inspection.</p></details></div></section>
+<aside class="band"><div class="wrap"><h2>What should the line deliver?</h2><a class="btn" href="contact.html">Contact</a></div></aside></main>
+<footer class="site-footer"><div class="wrap"><p>Gammagroup Industries</p><nav aria-label="All pages"><a class="" href="index.html">Home</a> <a class="" href="water.html">Water bottling</a> <a class="" href="lpg-cylinders.html" aria-current="page">LPG cylinders</a> <a class="" href="lpg-production.html">LPG production</a> <a class="" href="lpg-projects.html">LPG projects</a> <a class="" href="engineering.html">Engineering</a> <a class="" href="company.html">Company</a> <a class="" href="contact.html">Contact</a></nav></div></footer>
+<script>
+const toggle = document.querySelector('.menu-toggle'), nav = document.querySelector('#main-nav');
+const mobile = matchMedia('(max-width: 60rem)');
+function showMenu(open) {
+  nav.hidden = !open;
+  nav.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+}
+function syncMenu() { toggle.hidden = !mobile.matches; showMenu(!mobile.matches); }
+toggle.addEventListener('click', () => showMenu(nav.hidden));
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && mobile.matches && !nav.hidden) { showMenu(false); toggle.focus(); } });
+mobile.addEventListener('change', syncMenu); syncMenu(); document.documentElement.classList.add('js');
+</script></body></html>

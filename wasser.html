@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasserabfüllung | Gammagroup Industries</title><meta name="description" content="Für das vorgeschlagene Format sind 4.000 Flaschen pro Stunde vorgesehen. Das ist ein Auslegungsziel, kein gemessener Durchsatz.">
+<link rel="canonical" href="wasser.html">
+<link rel="alternate" hreflang="en" href="water.html">
+<link rel="alternate" hreflang="de" href="wasser.html">
+<link rel="alternate" hreflang="x-default" href="water.html">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="de.html"><img src="logo-white.png" alt=""><span>Gammagroup<small>Industries</small></span></a>
+<button hidden type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="true">Menü</button>
+<nav id="main-nav" class="site-nav" aria-label="Hauptnavigation"><a class="" href="wasser.html" aria-current="page">Wasserabfüllung</a> <a class="" href="lpg-zylinder.html">LPG-Zylinder</a> <a class="" href="engineering-de.html">Engineering</a> <a class="" href="kontakt.html">Kontakt</a></nav>
+<nav class="lang-switch" aria-label="Seitensprache"><a lang="en" hreflang="en" href="water.html">English</a> <a lang="de" hreflang="de" href="wasser.html" aria-current="page">Deutsch</a></nav></div></header>
+<main id="main" tabindex="-1"><section class="wrap hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">Wasserabfüllung</p>
+<h1 id="page-title">Stilles Wasser in <em>5-Liter-PET-Flaschen.</em></h1><p class="lead">Für das vorgeschlagene Format sind 4.000 Flaschen pro Stunde vorgesehen. Das ist ein Auslegungsziel, kein gemessener Durchsatz.</p><a class="btn" href="#overview">Vom Vorformling zur Palette</a> <a class="link" href="engineering-de.html">Engineering</a></div>
+<figure class="hero-media"><img src="assets/water.jpg" alt="Ansicht von Anlagen zur Wasserabfüllung"></figure></section>
+<section class="wrap section" id="overview"><div class="section-heading"><h2>Vom Vorformling zur Palette</h2></div>
+<dl class="facts"><div><dt>Produkt</dt><dd>Stilles Wasser</dd></div><div><dt>Format</dt><dd>5 l PET</dd></div><div><dt>Geplanter Durchsatz</dt><dd>4.000 Flaschen/h</dd></div></dl><div class="process"><details><summary>Streckblasen, Füllen und Verschließen</summary><p>Ein integrierter Block formt die PET-Flasche aus einem erwärmten Vorformling, füllt sie mit stillem Wasser und verschließt sie vor dem Auslauf.</p></details>
+<details><summary>Kontrollieren und Etikettieren</summary><p>Für das gewählte Format sind Füllstands- und Verschlusskontrollen festzulegen. Vor der Etikettierung ist Platz für die Ausschleusung vorzusehen.</p></details>
+<details><summary>Palettieren</summary><p>Gebinde, Lagenbild und Abtransport müssen zur vorgesehenen Logistik passen. Die Nennleistung des Füllers allein reicht zur Auslegung nicht aus.</p></details></div></section>
+<aside class="band"><div class="wrap"><h2>Was soll die Linie leisten?</h2><a class="btn" href="kontakt.html">Kontakt</a></div></aside></main>
+<footer class="site-footer"><div class="wrap"><p>Gammagroup Industries</p><nav aria-label="Alle Seiten"><a class="" href="de.html">Startseite</a> <a class="" href="wasser.html" aria-current="page">Wasserabfüllung</a> <a class="" href="lpg-zylinder.html">LPG-Zylinder</a> <a class="" href="lpg-produktion.html">LPG-Produktion</a> <a class="" href="lpg-projekte.html">LPG-Projekte</a> <a class="" href="engineering-de.html">Engineering</a> <a class="" href="unternehmen.html">Unternehmen</a> <a class="" href="kontakt.html">Kontakt</a></nav></div></footer>
+<script>
+const toggle = document.querySelector('.menu-toggle'), nav = document.querySelector('#main-nav');
+const mobile = matchMedia('(max-width: 60rem)');
+function showMenu(open) {
+  nav.hidden = !open;
+  nav.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+}
+function syncMenu() { toggle.hidden = !mobile.matches; showMenu(!mobile.matches); }
+toggle.addEventListener('click', () => showMenu(nav.hidden));
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && mobile.matches && !nav.hidden) { showMenu(false); toggle.focus(); } });
+mobile.addEventListener('change', syncMenu); syncMenu(); document.documentElement.classList.add('js');
+</script></body></html>
