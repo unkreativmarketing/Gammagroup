@@ -58,6 +58,7 @@ button, summary { cursor: pointer; }
 .hero-media, .machine { position: relative; min-width: 0; }
 .hero-media img, .feature img { width: 100%; object-fit: cover; background: var(--paper); filter: saturate(.82) contrast(1.035); }
 .hero-media img { aspect-ratio: 5 / 4; }
+.hero-media.project-map img { aspect-ratio: auto; height: auto; object-fit: contain; filter: none; }
 .hero-media::before { content: ''; position: absolute; z-index: 1; top: 0; left: 0; width: 17%; height: 3px; background: var(--red); }
 figcaption, .hero-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-block: .8rem; border-bottom: 1px solid var(--rule); color: var(--muted); }
 .figure-tag { padding-bottom: .6rem; }
