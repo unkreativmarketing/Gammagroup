@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-labelledby="t" fill="none">
+  <title id="t">Composite: 1 → 2 → 3</title>
+  <style>
+    @keyframes traverse { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(20px); } }
+    @keyframes lay { 0%, 100% { transform: skewX(0); } 50% { transform: skewX(34.59deg); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .guide { animation: traverse 2.8s .35s ease-in-out both; }
+      .strand { transform-origin: 133px 78px; animation: lay 2.8s .35s ease-in-out both; }
+    }
+  </style>
+  <defs><pattern id="fibre" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#d5e5e3"/><path d="m-5 5 10 10M5-5l10 10M-5 5 5-5m0 20L15 5" stroke="#577d80" stroke-width="1.5"/></pattern></defs>
+  <rect width="360" height="200" rx="8" fill="#f6f4f0"/>
+  <g stroke="#253e46" stroke-width="2.5" stroke-linejoin="round">
+    <!-- Open tooling around a liner silhouette -->
+    <path d="M14 78h24v13q-12 5-12 20v17q0 11 12 16v8H14z M85 78H61v13q12 5 12 20v17q0 11-12 16v8h24z" fill="#afcfcd"/>
+    <path d="M44 88h11v9q10 6 10 17v12a15 15 0 0 1-30 0v-12q0-11 9-17z" fill="#fff"/>
+    <!-- Winding spindle, fibre supply and enclosed oven -->
+    <path d="M113 119h65 M117 110v33h58v-33"/><rect x="123" y="107" width="46" height="24" rx="12" fill="url(#fibre)"/>
+    <circle cx="126" cy="83" r="9" fill="#fff"/><circle cx="126" cy="83" r="3"/>
+    <path class="strand" d="m133 78 4 29" stroke="#aa1820" stroke-width="1.8"/>
+    <rect class="guide" x="134" y="104" width="6" height="5" rx="1" fill="#ed1c24" stroke-width="1"/>
+    <path d="M189 94h40v50h-40z" fill="#afcfcd"/><path d="M195 101h28v33h-28z" fill="#fff"/><path d="M201 125q-5-5 0-10m8 10q-5-5 0-10m8 10q-5-5 0-10"/>
+    <!-- Inspected cylinder and its linked record -->
+    <path d="M270 89h12v8q10 5 10 17v19q0 12-16 12t-16-12v-19q0-12 10-17z" fill="url(#fibre)"/>
+    <path d="M294 119h10" stroke-dasharray="3 2"/><path d="M305 95h24l10 10v39h-34z" fill="#fff"/><path d="M329 95v11h10m-28 9h20m-20 7h15m-14 10 4 4 9-9"/>
+  </g>
+  <g fill="#943521"><path d="M80 43h31v-4l8 6-8 6v-5H80z M218 43h32v-4l8 6-8 6v-5h-32z"/><circle cx="49" cy="44" r="17"/><circle cx="175" cy="44" r="17"/><circle cx="298" cy="44" r="17"/></g>
+  <g fill="white" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle"><text x="49" y="52">1</text><text x="175" y="52">2</text><text x="298" y="52">3</text></g>
+</svg>

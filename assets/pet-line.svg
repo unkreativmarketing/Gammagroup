@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" fill="none" role="img" aria-labelledby="t">
+  <title id="t">PET: 1 → 2 → 3</title>
+  <style>
+    @keyframes unwind { to { transform: rotate(180deg); } }
+    @keyframes feed { to { stroke-dashoffset: -12; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .hub { transform-origin: 169px 85px; animation: unwind 1.6s .35s ease-in-out both; }
+      .web { animation: feed 1.6s .35s ease-in-out both; }
+    }
+  </style>
+  <rect width="360" height="200" rx="8" fill="#f6f4f0"/>
+  <g stroke="#253e46" stroke-width="2.5" stroke-linejoin="round">
+    <!-- Preform feed and integrated block -->
+    <path d="M13 68h26l-7 14H20z M25 82v12h17" fill="#afcfcd"/>
+    <rect x="41" y="76" width="95" height="58" rx="4" fill="#fff"/>
+    <path d="M48 85h80v36H48z" fill="#d5e5e3"/>
+    <path d="M59 91h6v15q-3 7-6 0z M82 91h7v5l5 8v12H77v-12l5-8z M108 91h8v6l5 7v12h-18v-12l5-7z" fill="#fff"/>
+    <path d="M51 134v15m76-15v15 M137 121h89v7h-89 M158 128v21m57-21v21"/>
+    <!-- Web from label reel to the bottle -->
+    <circle cx="169" cy="85" r="11" fill="#afcfcd"/><circle cx="169" cy="85" r="3"/>
+    <path d="m162 94 27 15 M198 87h9v8l6 8v17h-21v-17l6-8z" fill="#fff"/>
+    <path class="hub" d="M169 77v4m0 8v4" stroke="#aa1820" stroke-linecap="round"/>
+    <path class="web" d="m162 94 27 15" stroke="#ed1c24" stroke-width="1.7" stroke-dasharray="3 3"/>
+    <path d="M192 105h21v8h-21z" fill="#afcfcd"/>
+    <!-- Pallet with two lanes represented in perspective -->
+    <path d="m244 127 49-18 50 17-49 19z" fill="#fff"/><path d="m244 127 50 18 49-19v9l-49 19-50-18z" fill="#afcfcd"/>
+    <g fill="#d5e5e3"><path d="M286 76h9v7l6 8v25l-21 7V91l6-8z M264 86h9v7l6 8v25l-21 6v-31l6-8z M307 86h9v7l6 8v25l-21 6v-31l6-8z M285 96h9v7l6 8v25l-21 6v-31l6-8z"/></g>
+  </g>
+  <g fill="#943521"><path d="M137 43h19v-4l8 6-8 6v-5h-19z M221 43h24v-4l8 6-8 6v-5h-24z"/><circle cx="85" cy="44" r="17"/><circle cx="188" cy="44" r="17"/><circle cx="291" cy="44" r="17"/></g>
+  <g fill="white" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle"><text x="85" y="52">1</text><text x="188" y="52">2</text><text x="291" y="52">3</text></g>
+</svg>

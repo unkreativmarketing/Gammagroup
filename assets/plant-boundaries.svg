@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" fill="none" role="img" aria-labelledby="t">
+  <title id="t">1 / 2 / 3</title>
+  <rect width="360" height="200" rx="8" fill="#f6f4f0"/>
+  <g stroke="#253e46" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M22 135V71h75v66m-75 9v20h311v-20m0-16V71H97" stroke-dasharray="7 4"/>
+    <path d="M36 87h44v30H36z M36 97h44m-30-10v30m15-30v30" fill="#afcfcd"/>
+    <rect x="113" y="87" width="55" height="30" rx="6" fill="#fff"/><path d="M122 95h36v14h-36z" fill="#afcfcd"/>
+    <rect x="189" y="87" width="49" height="30" rx="6" fill="#fff"/><path d="M198 95h30v14h-30z" fill="#afcfcd"/>
+    <path d="M270 89h43v25h-43z M265 119h51m-44 0v5m36-5v5" fill="#afcfcd"/>
+    <path d="M9 140h125v-20m79 0v20h133m-9-5 9 5-9 5"/>
+    <path d="M75 132h30v15H75z" fill="#fff"/><path d="M82 136v7m8-7v7m8-7v7"/>
+  </g>
+  <g fill="#943521"><circle cx="58" cy="43" r="17"/><circle cx="176" cy="43" r="17"/><circle cx="291" cy="43" r="17"/></g>
+  <g fill="white" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle"><text x="58" y="51">1</text><text x="176" y="51">2</text><text x="291" y="51">3</text></g>
+</svg>

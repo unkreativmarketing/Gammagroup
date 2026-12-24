@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" fill="none" role="img" aria-labelledby="t">
+  <title id="t">LPG: 1 / 2 / 3</title>
+  <defs><pattern id="plies" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#d5e5e3"/><path d="m-1 1 7 7m0-7 2 2" stroke="#577d80" stroke-width="2"/></pattern></defs>
+  <rect width="360" height="200" rx="8" fill="#f6f4f0"/>
+  <g stroke="#253e46" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M102 39h28v12c29 5 41 22 41 51v24q0 37-54 42-54-5-54-42v-24c0-29 12-46 39-51z" fill="url(#plies)"/>
+    <path d="M107 42h18v16c27 5 38 21 38 45v22q0 30-46 35-46-5-46-35v-22c0-24 10-40 36-45z" fill="#87b5b4"/>
+    <path d="M112 42h8v20c27 7 38 19 38 42v20q0 26-41 31-41-5-41-31v-20c0-23 10-35 36-42z" fill="white"/>
+    <path d="M58 67V37l23-15h14v10h-9L68 44v23z M51 72h13v47H51z M50 135h17l12 28h76l12-28h15l-16 42H67z" fill="#647e85"/>
+    <path d="M159 107h36l27-64h33 M169 120h86 M176 145l31 22h48"/>
+  </g>
+  <g fill="#943521"><circle cx="273" cy="43" r="17"/><circle cx="273" cy="120" r="17"/><circle cx="273" cy="167" r="17"/></g>
+  <g fill="white" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle"><text x="273" y="51">1</text><text x="273" y="128">2</text><text x="273" y="175">3</text></g>
+</svg>

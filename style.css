@@ -19,7 +19,7 @@ h1, h2 { font-weight: 560; letter-spacing: -.055em; }
 h1 { font-size: clamp(2.85rem, 6.3vw, 6.65rem); }
 h2 { font-size: clamp(2.15rem, 4vw, 4.25rem); }
 h3 { font-size: clamp(1.45rem, 2.2vw, 2.3rem); letter-spacing: -.035em; }
-h1 em { font-family: Georgia, serif; font-weight: 400; color: var(--signal); }
+:is(h1, h2, h3) em { font: inherit; font-style: normal; color: var(--signal); }
 p { max-width: 65ch; color: var(--muted); }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-underline-offset: .25em; }
@@ -69,6 +69,14 @@ figcaption, .hero-foot { display: flex; flex-wrap: wrap; justify-content: space-
 .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap: 2.7rem clamp(1rem, 2.3vw, 2.5rem); }
 .feature img { aspect-ratio: 3 / 2; margin-bottom: 1.15rem; }
 .feature h3 { margin-block: .5rem .75rem; }
+.dossier-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.dossier-grid figure img { width: 100%; height: auto; }
+.dossier-grid figure ol { padding-inline-start: 1.65rem; line-height: 1.6; }
+.dossier-grid figure li::marker { color: var(--signal); font-weight: 700; }
+.home-project :is(h2, p) + p { margin-top: 1rem; }
+.site-footer nav { display: flex; flex-wrap: wrap; column-gap: 1rem; }
+.site-footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.lang-switch { column-gap: .6rem; }
 .facts, .facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1.5rem; }
 .facts > dl:only-child { grid-column: 1 / -1; }
 .facts > div, .facts dl > div, .facts > dl:not(:only-child) { border-top: 2px solid var(--ink); padding-top: 1rem; }
@@ -100,6 +108,7 @@ details > p { padding: 0 .25rem 1.5rem; }
   .header-cta { display: none; }
 }
 @media (max-width: 47rem) {
+  .dossier-grid { grid-template-columns: minmax(0, 1fr); }
   .wrap.hero, .hero-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-media img { aspect-ratio: 4 / 3; }
   .section-heading, .section-head { display: grid; align-items: start; }
